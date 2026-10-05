@@ -11,7 +11,7 @@ source:
   sha256: 8363eae5113ba3d11671fc71ef12f80bcd4c7fa68b5caf9a3ac184f8b9c03da1
 
 build:
-  number: 1
+  number: 2
 
 requirements:
   build:
@@ -30,13 +30,6 @@ requirements:
     - libhiredis
     - zstd
     - xxhash
-    - if: win
-      then:
-        - ucrt
-  run:
-    - if: win
-      then:
-        - ucrt
 
 tests:
   - script:
