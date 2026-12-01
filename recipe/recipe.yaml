@@ -1,6 +1,6 @@
 context:
   name: ccache
-  version: "4.14.3"
+  version: "4.14.4"
 
 package:
   name: ${{ name|lower }}
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/ccache/ccache/releases/download/v${{ version }}/ccache-${{ version }}.tar.gz
-  sha256: d50587abd5b787a7ba48cb1d76f7a4f09036e0181e742fc7383a8b154d73f0ba
+  sha256: 8363eae5113ba3d11671fc71ef12f80bcd4c7fa68b5caf9a3ac184f8b9c03da1
 
 build:
-  number: 2
+  number: 0
 
 requirements:
   build:
